@@ -1,4 +1,3 @@
-```markdown
 # NRF24 JAMMER (Flipper Zero FAP)
 
 Native Flipper Zero FAP application to control the companion serial firmware `cypher-jammer-serial.ino`.
